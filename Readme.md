@@ -2,6 +2,8 @@
 
 A lightweight C++ command-line task tracker that stores tasks in a local `tasks.json` file.
 
+Inspired by the [Task Tracker project on roadmap.sh](https://roadmap.sh/projects/task-tracker).
+
 ## Features
 
 - Add new tasks
